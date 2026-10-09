@@ -493,6 +493,82 @@
     color: var(--muted);
     line-height: 1.4;
   }
+
+  /* ── TIRE MARKINGS DECODER ── */
+
+.dc-entry{display:flex;align-items:center;gap:14px;width:100%;margin:6px 0 20px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#1d1a05,#2a2307);border:1.5px solid var(--yellow);cursor:pointer;position:relative;text-align:left;color:var(--white);font-family:'Barlow',sans-serif}
+.dc-entry .dc-ico{width:46px;height:46px;border-radius:12px;background:var(--yellow);color:#000;display:grid;place-items:center;flex:none}
+.dc-entry b{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1.5px;display:block;line-height:1;font-weight:400}
+.dc-entry span.s{font-size:13px;color:#cfc48a}
+.dc-entry .dc-go{margin-left:auto;color:var(--yellow);font-size:22px}
+.dc-entry .dc-pulse{position:absolute;top:-9px;right:12px;background:var(--red);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:11px;letter-spacing:1.5px;padding:2px 8px;border-radius:999px}
+#dc{--blue:#4aa3ff;position:fixed;top:0;right:0;bottom:0;left:0;z-index:2000;background:var(--black);overflow-y:auto;-webkit-overflow-scrolling:touch;display:none;color:var(--white);font-family:'Barlow',sans-serif}
+#dc *{box-sizing:border-box}
+#dc .wrap{max-width:480px;margin:0 auto;min-height:100%;position:relative}
+#dc .dch{background:var(--yellow);position:relative;overflow:hidden}
+#dc .dch::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--black) 0,var(--black) 12px,var(--yellow2) 12px,var(--yellow2) 24px)}
+#dc .dch-in{padding:calc(16px + env(safe-area-inset-top,0px)) 18px 22px;position:relative;z-index:1}
+#dc .dct{font-family:'Bebas Neue',sans-serif;font-size:38px;line-height:.92;color:#000;letter-spacing:2px}
+#dc .dcs{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#000;opacity:.7;margin-top:4px}
+#dc .back{display:inline-flex;align-items:center;gap:6px;background:#000;color:var(--yellow);border:0;border-radius:999px;padding:6px 14px 6px 11px;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:1.5px;font-size:13px;text-transform:uppercase;margin-bottom:8px;cursor:pointer}
+#dc .pad{padding:16px 14px 6px}
+#dc .field{display:flex;gap:8px}
+#dc .field input{flex:1;min-width:0;background:var(--dark2);border:1.5px solid var(--border);border-radius:12px;color:var(--white);padding:12px 14px;font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px;text-transform:uppercase}
+#dc .field input:focus{outline:none;border-color:var(--yellow)}
+#dc .btn{background:var(--yellow);color:#000;border:0;border-radius:12px;padding:0 16px;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;cursor:pointer}
+#dc .hint{font-size:12.5px;color:var(--muted);margin:8px 2px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#dc .ex{background:var(--dark3);border:1px solid var(--border);color:#ddd;border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:1px}
+#dc .result{margin:14px 14px 4px;background:var(--dark2);border:1px solid var(--border);border-radius:14px;padding:14px}
+#dc .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+#dc .tok{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:1.5px;line-height:1;padding:6px 10px 5px;border-radius:9px;background:var(--dark3);border-bottom:3px solid var(--c,#888);color:#fff}
+#dc .rows{display:flex;flex-direction:column;gap:9px}
+#dc .row{display:flex;gap:10px;align-items:flex-start}
+#dc .row i{flex:none;width:10px;height:10px;border-radius:50%;margin-top:6px;background:var(--c)}
+#dc .row b{font-family:'Barlow Condensed',sans-serif;font-size:17px;letter-spacing:.5px}
+#dc .row p{font-size:13.5px;color:#c9c9c9;line-height:1.4}
+#dc .calc{margin-top:12px;padding-top:12px;border-top:1px dashed var(--border);display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#dc .calc div{background:var(--dark);border-radius:10px;padding:8px 10px}
+#dc .calc small{display:block;font-family:'Barlow Condensed',sans-serif;letter-spacing:1.5px;font-size:11px;color:var(--muted);text-transform:uppercase}
+#dc .calc strong{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px;color:var(--yellow);font-weight:400}
+#dc .err{color:var(--red);font-size:13.5px}
+#dc .map{margin:14px;background:var(--dark2);border:1px solid var(--border);border-radius:14px;padding:12px 12px 8px}
+#dc .h3{font-family:'Bebas Neue',sans-serif;letter-spacing:2px;font-size:20px;margin-bottom:2px;font-weight:400}
+#dc .h3.sm{margin-top:10px;font-size:17px;color:var(--yellow)}
+#dc .map p{font-size:12.5px;color:var(--muted);margin-bottom:6px}
+#dc .pin{cursor:pointer}
+#dc .pin circle{fill:var(--yellow);stroke:#000;stroke-width:2}
+#dc .pin text{font-family:'Bebas Neue',sans-serif;font-size:16px;fill:#000;text-anchor:middle}
+#dc .search{margin:6px 14px 10px;position:relative}
+#dc .search input{width:100%;background:var(--dark2);border:1.5px solid var(--border);border-radius:12px;color:var(--white);padding:11px 14px 11px 38px;font-size:16px;font-family:'Barlow',sans-serif}
+#dc .search input:focus{outline:none;border-color:var(--yellow)}
+#dc .search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+#dc .filters{display:flex;gap:6px;overflow-x:auto;padding:0 14px 12px;scrollbar-width:none}
+#dc .filters::-webkit-scrollbar{display:none}
+#dc .f{flex:none;background:var(--dark2);border:1px solid var(--border);color:#bbb;border-radius:999px;padding:6px 13px;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:1px;font-size:14px;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+#dc .f[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#000}
+#dc .cat{margin:0 14px 10px;background:var(--dark2);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+#dc .cat>button{width:100%;display:flex;align-items:center;gap:12px;background:none;border:0;color:var(--white);padding:13px 14px;text-align:left;cursor:pointer;font-family:'Barlow',sans-serif}
+#dc .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--yellow);color:#000;font-family:'Bebas Neue',sans-serif;font-size:18px;display:grid;place-items:center}
+#dc .cat b{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1.5px;line-height:1;display:block;font-weight:400}
+#dc .cat small{color:var(--muted);font-size:12.5px}
+#dc .chev{margin-left:auto;transition:.2s;color:var(--muted)}
+#dc .cat.open .chev{transform:rotate(90deg);color:var(--yellow)}
+#dc .cbody{display:none;padding:0 14px 14px}
+#dc .cat.open .cbody{display:block}
+#dc .item{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--border)}
+#dc .term{flex:none;width:96px;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;color:var(--yellow);line-height:1.1;word-break:break-word}
+#dc .item p{font-size:13.5px;color:#cfcfcf;line-height:1.42}
+#dc .item p em{font-style:normal;color:#fff;font-weight:600}
+#dc .tbl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 4px}
+#dc .tbl.s4{grid-template-columns:repeat(4,1fr)}
+#dc .tbl div{background:var(--dark);border:1px solid var(--border);border-radius:8px;padding:6px 4px;text-align:center}
+#dc .tbl b{font-family:'Bebas Neue',sans-serif;font-size:20px;color:var(--yellow);letter-spacing:1px;display:block;line-height:1;font-weight:400}
+#dc .tbl span{font-size:11px;color:#aaa}
+#dc .empty{text-align:center;color:var(--muted);padding:22px 14px}
+#dc .foot{padding:10px 18px calc(30px + env(safe-area-inset-bottom,0px));font-size:11.5px;color:#777;line-height:1.45}
+#dc .legend{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:2px;font-size:11.5px;color:#aaa}
+#dc .legend span b{color:var(--yellow);font-family:'Bebas Neue',sans-serif;font-size:14px;margin-right:3px;font-weight:400}
+#dc mark{background:var(--yellow);color:#000;border-radius:2px;padding:0 1px}
 </style>
 </head>
 <body>
@@ -646,6 +722,15 @@
 
   </div><!-- /results -->
 
+  <!-- DECODER ENTRY -->
+  <div class="section-label"><span id="dc-entry-label">Справочник</span></div>
+  <button class="dc-entry" type="button" onclick="dcOpen()">
+    <span class="dc-pulse" id="dc-entry-badge">НОВОЕ</span>
+    <span class="dc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/></svg></span>
+    <span><b id="dc-entry-title">Расшифровка шин</b><span class="s" id="dc-entry-sub">Что значат все надписи на боковине</span></span>
+    <span class="dc-go">›</span>
+  </button>
+
   <div class="footer">
     Top Gear Tire Calculator &nbsp;·&nbsp; Powered by mathematics<br>
     <span style="font-size:13px;font-weight:700;color:var(--yellow);opacity:1;letter-spacing:2px;display:block;margin-top:6px">© 2026 DOLGOV S.A.</span>
@@ -653,6 +738,59 @@
   </div>
 
 </div>
+
+<!-- DECODER OVERLAY -->
+<div id="dc" role="dialog" aria-modal="true"><div class="wrap">
+  <div class="dch"><div class="dch-in">
+    <button class="back" id="dc-back" type="button">‹ Назад</button>
+    <div class="dct" id="dc-title">РАСШИФРОВКА</div>
+    <div class="dcs" id="dc-sub">Что написано на боковине шины</div>
+  </div></div>
+  <div class="pad">
+    <div class="field">
+      <input id="dc-inp" value="225/45 R17 94V XL" autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <button class="btn" id="dc-go" type="button">РАЗОБРАТЬ</button>
+    </div>
+    <div class="hint"><span id="dc-ex-label">Пример:</span>
+      <button class="ex" type="button">205/55 R16 91H</button>
+      <button class="ex" type="button">LT265/70 R17 121/118S</button>
+      <button class="ex" type="button">195/65 R16C 104/102T</button>
+      <button class="ex" type="button">HL 245/35 R21 99Y XL</button>
+    </div>
+  </div>
+  <div class="result" id="dc-res"></div>
+  <div class="map">
+    <div class="h3" id="dc-map-t">СХЕМА БОКОВИНЫ</div>
+    <p id="dc-map-s">Нажмите на номер — откроется нужный раздел справочника.</p>
+    <svg viewBox="0 -14 340 288" width="100%" role="img" aria-label="Tire sidewall">
+      <defs><radialGradient id="dcG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2b2b2b"/><stop offset="1" stop-color="#101010"/></radialGradient></defs>
+      <circle cx="170" cy="130" r="122" fill="url(#dcG)" stroke="#333" stroke-width="2"/>
+      <circle cx="170" cy="130" r="64" fill="#1c1c1c" stroke="#555" stroke-width="3"/>
+      <circle cx="170" cy="130" r="16" fill="#2c2c2c" stroke="#666"/>
+      <g stroke="#555" stroke-width="3" stroke-linecap="round"><path d="M170 66v34M170 160v34M106 130h34M200 130h34M124 84l24 24M192 152l24 24M216 84l-24 24M148 152l-24 24"/></g>
+      <path id="dcArcT" d="M 62 130 A 108 108 0 0 1 278 130" fill="none"/>
+      <text font-family="Bebas Neue" font-size="20" letter-spacing="3" fill="#f0f0f0"><textPath href="#dcArcT" startOffset="50%" text-anchor="middle">225/45 R17 94V XL</textPath></text>
+      <path id="dcArcB" d="M 70 150 A 100 100 0 0 0 270 150" fill="none"/>
+      <text font-family="Bebas Neue" font-size="15" letter-spacing="2" fill="#9a9a9a"><textPath href="#dcArcB" startOffset="50%" text-anchor="middle">M+S · 3PMSF · TUBELESS · TWI</textPath></text>
+      <g class="pin" data-go="size"><circle cx="64" cy="70" r="13"/><text x="64" y="76">1</text></g>
+      <g class="pin" data-go="load"><circle cx="170" cy="6" r="13"/><text x="170" y="12">2</text></g>
+      <g class="pin" data-go="season"><circle cx="276" cy="70" r="13"/><text x="276" y="76">3</text></g>
+      <g class="pin" data-go="date"><circle cx="298" cy="170" r="13"/><text x="298" y="176">4</text></g>
+      <g class="pin" data-go="safety"><circle cx="170" cy="254" r="13"/><text x="170" y="260">5</text></g>
+      <g class="pin" data-go="ev"><circle cx="278" cy="226" r="13"/><text x="278" y="232">7</text></g>
+      <g class="pin" data-go="oem"><circle cx="62" cy="226" r="13"/><text x="62" y="232">8</text></g>
+      <g class="pin" data-go="label"><circle cx="42" cy="170" r="13"/><text x="42" y="176">6</text></g>
+    </svg>
+    <div class="legend" id="dc-legend"></div>
+  </div>
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l4 4"/></svg>
+    <input id="dc-q" type="search" placeholder="Найти: XL, M+S, DOT, ZP…" autocomplete="off">
+  </div>
+  <div class="filters" id="dc-filters"></div>
+  <div id="dc-cats"></div>
+  <div class="foot" id="dc-foot"></div>
+</div></div>
 
 <script>
 /* ══════════ I18N ══════════ */
@@ -823,6 +961,202 @@ var translations = {
   }
 };
 
+/* ══════════ TIRE MARKINGS DECODER — DATA ══════════ */
+var DC_LOAD=[335,345,355,365,375,387,400,412,425,437,450,462,475,487,500,515,530,545,560,580,600,615,630,650,670,690,710,730,750,775,800,825,850,875,900,925,950,975,1000,1030,1060,1090,1120,1150,1180,1215,1250,1285,1320,1360,1400,1450,1500,1550,1600,1650,1700,1750]; /* индексы 70..126 */
+var DC_SPEED={J:100,K:110,L:120,M:130,N:140,P:150,Q:160,R:170,S:180,T:190,U:200,H:210,V:240,W:270,Y:300};
+
+/* item: [термин RU, термин EN (null = тот же), описание RU, описание EN] */
+var DC_CATS=[
+ {id:'size',n:1,t:['Размер','Size'],d:['Ширина, профиль, диаметр, тип конструкции','Width, profile, diameter, construction'],items:[
+  ['225',null,'Ширина шины в миллиметрах — от одного борта до другого по протектору.','Tire width in millimetres, measured across the tread from sidewall to sidewall.'],
+  ['45',null,'Профиль: высота боковины в процентах от ширины. У 225/45 это 45% от 225 мм ≈ 101 мм.','Aspect ratio: sidewall height as a percentage of width. For 225/45 it is 45% of 225 mm ≈ 101 mm.'],
+  ['R',null,'Радиальная конструкция — у всех современных легковых шин. <em>D</em> — диагональная, <em>B</em> — диагональная с брекером (встречается у ретро и спецтехники).','Radial construction, used on all modern passenger tires. <em>D</em> is diagonal (bias-ply), <em>B</em> is belted bias (found on classic cars and special equipment).'],
+  ['ZR',null,'Шина рассчитана на скорость выше 240 км/ч. Сейчас вместо этого обычно пишут «R» и индекс скорости <em>W/Y</em>.','Rated for speeds above 240 km/h (150 mph). Today manufacturers usually print «R» with a <em>W/Y</em> speed index instead.'],
+  ['17',null,'Посадочный диаметр под диск в дюймах (1″ = 25,4 мм). Должен совпадать с диаметром диска.','Rim diameter in inches (1″ = 25.4 mm). It must match the wheel diameter.'],
+  ['P',null,'Passenger — легковая шина по стандарту США (например P225/50 R17).','Passenger — US-standard passenger car tire (for example P225/50 R17).'],
+  ['LT',null,'Light Truck — шина для лёгких грузовиков и пикапов, жёстче и с другой нагрузкой.','Light Truck — tire for light trucks and pickups, stiffer and with a different load rating.'],
+  ['C',null,'Commercial — для микроавтобусов и фургонов (195/65 R16<em>C</em>). Рассчитана на большую нагрузку и давление.','Commercial — for vans and minibuses (195/65 R16<em>C</em>). Built for higher loads and pressures.'],
+  ['T',null,'Temporary — докатка, запасное колесо. Ехать на ней долго и быстро нельзя.','Temporary — a spare tire. Do not drive far or fast on it.'],
+  ['ST',null,'Special Trailer — только для прицепов, на ведущую ось автомобиля ставить нельзя.','Special Trailer — for trailers only. Never fit it on a car.'],
+  ['31×10.5 R15',null,'Дюймовая маркировка внедорожных шин: наружный диаметр × ширина × посадочный диаметр, всё в дюймах.','Inch sizing used on off-road tires: overall diameter × width × rim diameter, all in inches.']
+ ]},
+ {id:'load',n:2,t:['Нагрузка и скорость','Load and speed'],d:['Индексы, XL, максимальное давление','Indexes, XL, maximum pressure'],tables:1,items:[
+  ['94',null,'Индекс нагрузки — условный код максимальной массы на одну шину. 94 = 670 кг. Таблица ниже.','Load index — a code for the maximum weight one tire can carry. 94 = 670 kg (1477 lbs). See the table below.'],
+  ['121/118',null,'Два индекса: первый — шина стоит на оси по одной, второй — сдвоенная (грузовые и коммерческие).','Two indexes: the first is for single fitment on an axle, the second for dual fitment (trucks and commercial tires).'],
+  ['V',null,'Индекс скорости — предельная скорость при полной нагрузке. V = до 240 км/ч. Таблица ниже.','Speed rating — the top speed the tire can sustain at full load. V = up to 240 km/h (149 mph). See the table below.'],
+  ['XL',null,'Extra Load / Reinforced (RF) — усиленная шина, выдерживает больше нагрузки при повышенном давлении, чем обычная того же размера. Обычная — <em>SL</em> (Standard Load).','Extra Load / Reinforced (RF) — a reinforced tire that carries more load at higher pressure than a standard tire of the same size. A normal tire is <em>SL</em> (Standard Load).'],
+  ['Load Range','Load Range','У LT-шин вместо индекса часто пишут класс прочности: Load Range C, D, E или 6PR, 8PR, 10PR — чем выше, тем больше нагрузка.','LT tires often show a ply class instead: Load Range C, D, E or 6PR, 8PR, 10PR. The higher it is, the more load the tire carries.'],
+  ['MAX LOAD / MAX PRESS',null,'Предельная нагрузка и предельное давление, на которые рассчитана шина, например 670 кг (1477 lbs) и 340 кПа (50 psi). Это <em>максимум, а не рабочее давление</em>: накачивать нужно по наклейке на автомобиле.','The maximum load and pressure the tire is built for, e.g. 670 kg (1477 lbs) and 340 kPa (50 psi). This is the <em>maximum, not the recommended pressure</em>: inflate to the figure on the car\'s door-jamb sticker.']
+ ]},
+ {id:'season',n:3,t:['Сезон и назначение','Season and use'],d:['Лето, зима, всесезонка, M+S, снежинка','Summer, winter, all-season, M+S, snowflake'],items:[
+  ['—','—','Нет сезонных значков — как правило, летняя шина.','No seasonal symbols — usually a summer tire.'],
+  ['M+S',null,'Mud and Snow, «грязь и снег». Заявлено производителем без обязательных тестов, поэтому на самом деле это не гарантия зимних свойств.','Mud and Snow. Declared by the manufacturer without a mandatory test, so it is not a guarantee of real winter performance.'],
+  ['3PMSF',null,'Три пика и снежинка — шина прошла стандартизованное испытание на снегу и считается настоящей зимней или всесезонной (зимой в ряде стран обязательна).','Three-Peak Mountain Snowflake — the tire passed a standardised snow test and counts as a true winter or all-weather tire (required in winter in several countries).'],
+  ['ALL SEASON / 4S / AS',null,'Всесезонная шина: компромисс между летней и зимней.','All-season tire: a compromise between summer and winter.'],
+  ['STUDDED / STUDDABLE',null,'Шипованная или подготовленная под шипы (с гнёздами для шипов).','Studded, or ready for studs (with stud pockets).'],
+  ['AT / MT / HT',null,'All Terrain, Mud Terrain, Highway Terrain — для разных покрытий: бездорожье, грязь, шоссе. Бывают на внедорожниках.','All Terrain, Mud Terrain, Highway Terrain — for different surfaces: mixed off-road, mud, highway. Common on SUVs and pickups.'],
+  ['ROTATION →',null,'Стрелка вращения: шина направленная, ставить нужно так, чтобы при движении вперёд стрелка указывала по ходу.','Rotation arrow: the tire is directional and must be mounted so the arrow points in the forward direction of travel.'],
+  ['OUTSIDE / INSIDE',null,'Асимметричный протектор: сторона с надписью OUTSIDE должна быть снаружи, INSIDE — внутри автомобиля.','Asymmetric tread: the side marked OUTSIDE must face out, INSIDE must face the car.'],
+  ['TL / TT',null,'Tubeless — бескамерная; Tube Type — только с камерой. На легковых почти всегда TL.','Tubeless, or Tube Type (needs an inner tube). Passenger tires are almost always TL.'],
+  ['FR / MFS / FP',null,'Защитный бортик (ободок) на боковине — защищает диск от бордюров.','Rim protector ridge on the sidewall: protects the wheel from curb scrapes.']
+ ]},
+ {id:'date',n:4,t:['Дата выпуска и износ','Date and wear'],d:['DOT, возраст, индикатор износа','DOT, age, wear indicator'],items:[
+  ['DOT',null,'Код США, есть на любой шине. Дальше идут код завода, размера и производителя. Нужно только последнее — 4 цифры в овале.','The US code found on every tire. It is followed by plant, size and manufacturer codes. Only the last part matters here: 4 digits in an oval.'],
+  ['2523',null,'Последние 4 цифры DOT: <em>неделя</em> и <em>год</em>. 2523 — 25-я неделя 2023 года. До 2000 года писали три цифры и значок-треугольник.','The last 4 DOT digits: <em>week</em> and <em>year</em>. 2523 = week 25 of 2023. Before 2000 only three digits and a triangle were used.'],
+  ['Возраст','Age','Производители советуют внимательно проверять шины старше 5 лет и менять не позже 10 лет с даты выпуска, даже если протектор ещё глубокий.','Manufacturers advise inspecting tires older than 5 years and replacing them no later than 10 years from the production date, even if the tread is still deep.'],
+  ['TWI',null,'Tread Wear Indicator (на боковине — буквы или треугольник): в канавках протектора есть перемычки высотой 1,6 мм. Дошёл протектор до них — шина изношена. Для зимней резины лучше менять при 4 мм.','Tread Wear Indicator (letters or a triangle on the sidewall): small bars 1.6 mm high sit in the tread grooves. When the tread reaches them the tire is worn out. Winter tires are better replaced at 4 mm.'],
+  ['MADE IN …',null,'Страна производства. На качество напрямую не указывает.','Country of manufacture. It does not directly say anything about quality.'],
+  ['Жёлтая метка','Yellow dot','Самая лёгкая точка шины. При монтаже её совмещают с ниппелем, чтобы меньше грузов на балансировке.','The lightest point of the tire. It is aligned with the valve stem when mounting, so less balancing weight is needed.'],
+  ['Красная метка','Red dot','Точка наибольшего радиального усилия. Совмещают с самой низкой точкой на ободе диска.','The point of highest radial force. It is aligned with the lowest point of the wheel rim.']
+ ]},
+ {id:'safety',n:5,t:['Безопасность и технологии','Safety and technology'],d:['E-mark, RunFlat, герметик','E-mark, run-flat, sealant'],items:[
+  ['E4 в круге','E4 in a circle','Знак ECE: шина одобрена по европейским нормам. Цифра после E — страна одобрения (E1 Германия, E2 Франция, E3 Италия, E4 Нидерланды, E5 Швеция, E11 Великобритания, E22 Россия), дальше номер сертификата.','ECE mark: the tire is approved to European regulations. The number after E is the approving country (E1 Germany, E2 France, E3 Italy, E4 Netherlands, E5 Sweden, E11 United Kingdom, E22 Russia), followed by the certificate number.'],
+  ['RFT / ZP / SSR / ROF / DSST',null,'Run Flat: после прокола можно проехать до ~80 км со скоростью до ~80 км/ч. Нужна система контроля давления в шинах.','Run Flat: after a puncture you can drive about 80 km at up to ~80 km/h (50 mph). A tire pressure monitoring system is required.'],
+  ['SEAL / SelfSeal',null,'Внутри нанесён герметик, который закрывает мелкие проколы.','A sealant layer inside the tire closes small punctures.'],
+  ['TREAD 4 PLIES…',null,'Состав корда: сколько слоёв и из чего (полиэстер, сталь, нейлон) в протекторе и боковине.','Cord construction: how many plies and of what material (polyester, steel, nylon) in the tread and sidewall.']
+ ]},
+ {id:'label',n:6,t:['Этикетка ЕС и UTQG','EU label and UTQG'],d:['Расход, сцепление, шум, износ','Fuel, grip, noise, wear'],items:[
+  ['Топливо A–E','Fuel A–E','Экономичность: A — лучший класс, E — худший. Разница между A и E примерно 7,5% расхода топлива.','Fuel efficiency: A is the best class, E the worst. The gap between A and E is roughly 7.5% of fuel consumption.'],
+  ['Сцепление A–E','Wet grip A–E','Торможение на мокром асфальте. A — самый короткий тормозной путь.','Braking on wet roads. A gives the shortest stopping distance.'],
+  ['Шум дБ + волны','Noise dB + waves','Внешний шум в децибелах и 1–3 волны: одна — тихо, три — громко.','External noise in decibels and 1–3 waves: one is quiet, three is loud.'],
+  ['Снежинка / лёд','Snowflake / ice','Значки: снежинка в горе — 3PMSF (снег), снежинка в шине — сцепление на льду.','Symbols: snowflake inside a mountain — 3PMSF (snow); snowflake on a tire — ice grip.'],
+  ['TREADWEAR 400',null,'UTQG (США): износостойкость относительно эталона 100. 400 — условно в 4 раза дольше эталона. Сравнивать можно только в пределах одного бренда.','UTQG (USA): wear rating relative to a reference of 100. 400 means roughly four times the reference. Compare only within one brand.'],
+  ['TRACTION AA/A/B/C',null,'UTQG: торможение на мокром. AA — лучшее, C — слабое.','UTQG: wet braking. AA is the best, C the weakest.'],
+  ['TEMPERATURE A/B/C',null,'UTQG: устойчивость к нагреву на скорости. A — лучшая.','UTQG: heat resistance at speed. A is the best.']
+ ]},
+ {id:'ev',n:7,t:['Электромобили и тишина','Electric cars and quiet'],d:['HL, EV, шумопоглощающая пена, низкое сопротивление качению','HL, EV, noise-absorbing foam, low rolling resistance'],items:[
+  ['HL',null,'High Load — «повышенная нагрузка», ставится перед размером (HL 245/35 R21 99Y XL). Рассчитана на тяжёлые электромобили: выдерживает примерно на 6–9% больше, чем XL, и до ~20% больше обычной шины того же размера.','High Load, printed before the size (HL 245/35 R21 99Y XL). Built for heavy electric vehicles: it carries roughly 6–9% more than XL and up to ~20% more than a standard tire of the same size.'],
+  ['EV / ELECT / EDR / ERC',null,'Шина создана или одобрена для электромобилей: усиленный каркас, низкое сопротивление качению, рассчитана на мгновенный крутящий момент. У разных брендов своё обозначение: <em>ELECT</em> — Pirelli, <em>EDR</em> (Electric Drive Ready) — Goodyear, <em>ERC</em> — Electrified Road Control.','The tire is designed or approved for electric vehicles: reinforced casing, low rolling resistance, built for instant torque. Brands use their own marks: <em>ELECT</em> — Pirelli, <em>EDR</em> (Electric Drive Ready) — Goodyear, <em>ERC</em> — Electrified Road Control.'],
+  ['ULRR / C+',null,'Сверхнизкое сопротивление качению для большего запаса хода. Бренды обозначают это по-своему, например <em>C+</em> у Bridgestone (Turanza Eco). Встречаются и другие буквенные метки: проверяйте описание модели у производителя.','Ultra-low rolling resistance for extra range. Brands label it differently, e.g. <em>C+</em> at Bridgestone (Turanza Eco). Other letter marks exist: check the model description from the manufacturer.'],
+  ['ACOUSTIC / ACO / ACOU',null,'Michelin Acoustic: внутри слой шумопоглощающей пены, она уменьшает гул в салоне. Особенно заметно на электромобилях, где нет шума двигателя.','Michelin Acoustic: a layer of noise-absorbing foam inside the tire reduces cabin noise. It is especially noticeable on electric cars, where there is no engine sound.'],
+  ['PNCS / NCS / NC',null,'Pirelli Noise Cancelling System — пена на внутренней стороне протектора. У других брендов: <em>SoundComfort / SCT</em> — Goodyear, <em>ContiSilent</em> — Continental, <em>Sound Absorber</em> — Hankook, <em>S-CORE</em> — Falken, <em>Silent / SIL</em> — общее обозначение.','Pirelli Noise Cancelling System — foam on the inner side of the tread. Other brands: <em>SoundComfort / SCT</em> — Goodyear, <em>ContiSilent</em> — Continental, <em>Sound Absorber</em> — Hankook, <em>S-CORE</em> — Falken, <em>Silent / SIL</em> — a generic mark.'],
+  ['Пена и ремонт','Foam and repair','Шины с пеной внутри обычно можно ремонтировать, но не в каждом шиномонтаже: уточняйте заранее и спрашивайте у производителя шины, допускает ли он ремонт.','Tires with foam inside can usually be repaired, but not at every tire shop: ask in advance and check whether the tire manufacturer allows repair.'],
+  ['Износ на электромобиле','Wear on an EV','Электромобили тяжелее и быстрее разгоняются, поэтому шины изнашиваются заметно быстрее. Регулярно переставляйте колёса и держите давление строго по наклейке на стойке двери.','Electric cars are heavier and accelerate harder, so tires wear noticeably faster. Rotate the wheels regularly and keep pressure exactly as on the door-jamb sticker.']
+ ]},
+ {id:'oem',n:8,t:['Метки автопроизводителей','Carmaker markings'],d:['★, MO, AO, N0, T0 и др.: шина одобрена конкретной маркой','★, MO, AO, N0, T0 and more: approved by a specific brand'],items:[
+  ['Что это','What is it','Это код, который автопроизводитель выдаёт шине после совместных испытаний: подгоняют жёсткость, сцепление, шум и поведение именно под эту модель. Такая шина — «родная» (OE). Ставить обычную можно, но поведение автомобиля может немного отличаться.','A code the carmaker gives a tire after joint testing: stiffness, grip, noise and handling are tuned for that model. Such a tire is original equipment (OE). You may fit a normal tire, but the car may feel slightly different.'],
+  ['★ / ★1 / i★',null,'BMW и Mini. <em>★1</em> — свежий вариант для X5/X6, <em>i★</em> — электрические iX.','BMW and Mini. <em>★1</em> is a newer variant for X5/X6, <em>i★</em> is for the electric iX.'],
+  ['MO / MO1 / MOE',null,'Mercedes-Benz. <em>MO1</em> — AMG и спортивные версии, <em>MOE</em> — RunFlat, <em>MOE-S</em> — RunFlat и тихая, <em>MO-S</em> — тихая.','Mercedes-Benz. <em>MO1</em> — AMG and performance versions, <em>MOE</em> — run-flat, <em>MOE-S</em> — run-flat and silent, <em>MO-S</em> — silent.'],
+  ['AO / AO1 / RO1 / AO+',null,'Audi. <em>AO1–AO3</em> — Quattro, RS, R8; <em>RO1, RO2</em> — Quattro; <em>AO+</em> — электрические модели группы VW.','Audi. <em>AO1–AO3</em> — Quattro, RS, R8; <em>RO1, RO2</em> — Quattro; <em>AO+</em> — electric models of the VW group.'],
+  ['N0–N6 / NF0',null,'Porsche. Цифра — поколение одобрения: N0 первое, N1–N3 улучшения, <em>N4</em> — гибриды и электро, <em>N5</em> — после 2020 (Taycan). <em>NF0, NF1</em> — Taycan.','Porsche. The digit is the approval generation: N0 first, N1–N3 refinements, <em>N4</em> hybrid and electric, <em>N5</em> post-2020 (Taycan). <em>NF0, NF1</em> — Taycan.'],
+  ['T0 / T1 / T2',null,'Tesla. Это <em>ноль</em> (T0), а не буква O. T1 и T2 — обновлённые версии одобрения. <em>TO</em> с буквой O — другой код.','Tesla. That is a <em>zero</em> (T0), not the letter O. T1 and T2 are updated approval versions. <em>TO</em> with a letter O is a different code.'],
+  ['F / F01 / F02 / K1',null,'Ferrari: <em>F</em> — 296, 812, LaFerrari и др.; <em>F01</em> — California, Portofino; <em>F02</em> — 488, F8; <em>K1–K3</em> — более ранние модели.','Ferrari: <em>F</em> — 296, 812, LaFerrari and others; <em>F01</em> — California, Portofino; <em>F02</em> — 488, F8; <em>K1–K3</em> — earlier models.'],
+  ['L / L1 / LB / LM',null,'Lamborghini: <em>L, L1</em> — общее одобрение, <em>LB</em> — Huracán 2WD, <em>LM</em> — Urus.','Lamborghini: <em>L, L1</em> — general approval, <em>LB</em> — Huracán 2WD, <em>LM</em> — Urus.'],
+  ['MGT / MGT1 / MGT2',null,'Maserati.','Maserati.'],
+  ['MC / MC1 / MC2',null,'McLaren. <em>MC-C</em> — Pirelli Cyber Tyre на Artura (шина с датчиком внутри).','McLaren. <em>MC-C</em> — Pirelli Cyber Tyre on the Artura (a tire with a sensor inside).'],
+  ['B / BC / BL / BN',null,'Bentley: <em>BC</em> и <em>BL</em> — Continental и Flying Spur, <em>BN</em> — Mulsanne.','Bentley: <em>BC</em> and <em>BL</em> — Continental and Flying Spur, <em>BN</em> — Mulsanne.'],
+  ['VOL / POL',null,'Volvo. <em>POL</em> — Polestar, обычно с шумопоглощающей пеной.','Volvo. <em>POL</em> — Polestar, usually with noise-absorbing foam.'],
+  ['J / LR',null,'Jaguar и Land Rover.','Jaguar and Land Rover.'],
+  ['RE / I / LM1',null,'Электро: <em>RE</em> — Renault Electric, <em>I</em> — NIO, <em>LM1</em> — Lucid Air.','Electric: <em>RE</em> — Renault Electric, <em>I</em> — NIO, <em>LM1</em> — Lucid Air.'],
+  ['Коды меняются','Codes change','Автопроизводители регулярно обновляют коды и добавляют новые. Если вашего кода нет в списке, он, скорее всего, новый: уточните на сайте производителя шины.','Carmakers update codes and add new ones regularly. If your code is not listed it is probably new: check the tire manufacturer\'s website.']
+ ]}
+];
+
+/* ══════════ UI STRINGS ══════════ */
+var DC_UI={
+ ru:{section:'Справочник',badge:'НОВОЕ',entryT:'Расшифровка шин',entryS:'Что значат все надписи на боковине',title:'РАСШИФРОВКА',sub:'Что написано на боковине шины',back:'‹ Назад',go:'РАЗОБРАТЬ',ex:'Пример:',mapT:'СХЕМА БОКОВИНЫ',mapS:'Нажмите на номер — откроется нужный раздел справочника.',searchPh:'Найти: XL, M+S, DOT, ZP…',all:'Всё',foot:'Справочная информация. Допустимые размеры, нагрузку и давление для вашего автомобиля смотрите в инструкции и на наклейке на стойке двери или лючке бензобака.',empty:'Ничего не нашлось. Попробуйте «XL», «DOT» или «RFT».',err:'Не удалось разобрать. Формат: 225/45 R17 94V XL (ширина/профиль, R, диаметр, индексы).',dia:'Наружный диаметр',sw:'Высота боковины',mm:'мм',kg:'кг',kmh:'км/ч',loadT:'Индексы нагрузки (избранные)',speedT:'Индексы скорости',legend:['размер','нагрузка и скорость','сезон','дата выпуска','безопасность','этикетка ЕС','электромобили','метки марок'],aria:'Маркировка шины'},
+ en:{section:'Reference',badge:'NEW',entryT:'Tire markings decoder',entryS:'What every sidewall marking means',title:'DECODER',sub:'What is written on the tire sidewall',back:'‹ Back',go:'DECODE',ex:'Example:',mapT:'SIDEWALL MAP',mapS:'Tap a number to open the matching reference section.',searchPh:'Search: XL, M+S, DOT, ZP…',all:'All',foot:'Reference information. For permitted sizes, load and pressure for your car, check the owner\'s manual and the sticker on the door jamb or fuel flap.',empty:'Nothing found. Try “XL”, “DOT” or “RFT”.',err:'Could not decode. Format: 225/45 R17 94V XL (width/profile, R, diameter, indexes).',dia:'Overall diameter',sw:'Sidewall height',mm:'mm',kg:'kg',kmh:'km/h',loadT:'Load indexes (selected)',speedT:'Speed ratings',legend:['size','load & speed','season','date','safety','EU label','electric','carmaker'],aria:'Tire marking'},
+ es:{section:'Referencia',badge:'NUEVO',entryT:'Decodificador de neumáticos',entryS:'Qué significa cada marca del flanco',title:'DECODIFICADOR',sub:'Qué está escrito en el flanco del neumático',back:'‹ Atrás',go:'ANALIZAR',ex:'Ejemplo:',mapT:'MAPA DEL FLANCO',mapS:'Toque un número para abrir la sección correspondiente.',searchPh:'Buscar: XL, M+S, DOT, ZP…',all:'Todo',foot:'Información de referencia. Consulte el manual y la etiqueta de la puerta o de la tapa del depósito para tamaños, carga y presión permitidos.',empty:'No se encontró nada. Pruebe «XL», «DOT» o «RFT».',err:'No se pudo analizar. Formato: 225/45 R17 94V XL.',dia:'Diámetro exterior',sw:'Altura del flanco',loadT:'Índices de carga (selección)',speedT:'Índices de velocidad',legend:['tamaño','carga y velocidad','estación','fecha','seguridad','etiqueta UE','eléctricos','marcas de coche']},
+ de:{section:'Nachschlagewerk',badge:'NEU',entryT:'Reifenkennzeichnung',entryS:'Was alle Angaben an der Flanke bedeuten',title:'DEKODIERER',sub:'Was auf der Reifenflanke steht',back:'‹ Zurück',go:'ANALYSIEREN',ex:'Beispiel:',mapT:'FLANKENKARTE',mapS:'Nummer antippen, um den passenden Abschnitt zu öffnen.',searchPh:'Suchen: XL, M+S, DOT, ZP…',all:'Alle',foot:'Referenzinformation. Zulässige Größen, Last und Luftdruck finden Sie in der Betriebsanleitung und auf dem Aufkleber an der Tür oder Tankklappe.',empty:'Nichts gefunden. Versuchen Sie „XL“, „DOT“ oder „RFT“.',err:'Konnte nicht gelesen werden. Format: 225/45 R17 94V XL.',dia:'Außendurchmesser',sw:'Flankenhöhe',loadT:'Tragfähigkeitsindizes (Auswahl)',speedT:'Geschwindigkeitsindizes',legend:['Größe','Last & Tempo','Saison','Datum','Sicherheit','EU-Label','Elektro','Fahrzeughersteller']}
+};
+
+/* подписи и пояснения для разбора введённой маркировки (RU/EN; ES/DE используют EN) */
+var DC_P={
+ ru:{hl:['High Load','Повышенная нагрузка: шина для тяжёлых электромобилей, выдерживает на 6–9% больше, чем XL'],type:'Тип шины',pn:{P:'Легковая шина по стандарту США',LT:'Шина для лёгких грузовиков и пикапов',ST:'Шина только для прицепов',T:'Докатка (запасное колесо)'},width:['Ширина',function(w){return w+' мм — ширина шины по протектору';}],prof:['Профиль',function(a,h){return 'Высота боковины — '+a+'% от ширины, то есть ≈ '+h+' мм';}],cons:'Конструкция',cn:{R:'Радиальная конструкция (у всех современных шин)',ZR:'Радиальная, рассчитана на скорость выше 240 км/ч',D:'Диагональная конструкция',B:'Диагональная с брекером','-':'Диагональная конструкция'},rim:['Диаметр диска',function(r){return 'Посадочный диаметр '+r+'″ = '+Math.round(r*25.4)+' мм. Диск должен быть таким же';}],com:['Коммерческая','Для микроавтобусов и фургонов, большая нагрузка и давление'],load:'Индекс нагрузки',loadOk:function(a){return 'до '+a+' кг на одну шину';},loadDual:function(a,b){return a+' кг на одиночной шине / '+b+' кг сдвоенной';},loadBad:'Индекс вне таблицы 70–126',speed:'Индекс скорости',speedOk:function(v){return 'До '+v+' км/ч при полной нагрузке';},speedBad:'Неизвестный индекс',xl:['Усиленная','Extra Load / Reinforced: выдерживает больше нагрузки при повышенном давлении']},
+ en:{hl:['High Load','High load: for heavy electric vehicles, carries 6–9% more than XL'],type:'Tire type',pn:{P:'US-standard passenger tire',LT:'Light truck and pickup tire',ST:'Trailer-only tire',T:'Temporary spare tire'},width:['Width',function(w){return w+' mm — tire width across the tread';}],prof:['Aspect ratio',function(a,h){return 'Sidewall height is '+a+'% of the width, ≈ '+h+' mm';}],cons:'Construction',cn:{R:'Radial construction (all modern tires)',ZR:'Radial, rated for speeds above 240 km/h',D:'Diagonal (bias-ply) construction',B:'Belted bias construction','-':'Diagonal (bias-ply) construction'},rim:['Rim diameter',function(r){return 'Rim diameter '+r+'″ = '+Math.round(r*25.4)+' mm. The wheel must match';}],com:['Commercial','For vans and minibuses, higher load and pressure'],load:'Load index',loadOk:function(a){return 'up to '+a+' kg per tire';},loadDual:function(a,b){return a+' kg single fitment / '+b+' kg dual fitment';},loadBad:'Index outside the 70–126 table',speed:'Speed rating',speedOk:function(v){return 'Up to '+v+' km/h ('+Math.round(v*0.621)+' mph) at full load';},speedBad:'Unknown rating',xl:['Reinforced','Extra Load / Reinforced: carries more load at higher pressure']}
+};
+
+/* ══════════ TIRE MARKINGS DECODER — LOGIC ══════════ */
+var dcState={f:'all',q:'',open:null,inp:'225/45 R17 94V XL'};
+function dcId(i){return document.getElementById(i);}
+function dcUI(){var l=(typeof currentLang!=='undefined'&&DC_UI[currentLang])?currentLang:'ru';var o={},k;for(k in DC_UI.en)o[k]=DC_UI.en[k];if(l!=='en'){for(k in DC_UI[l])o[k]=DC_UI[l][k];}return o;}
+function dcC(){return (typeof currentLang!=='undefined'&&currentLang==='ru')?0:1;} /* индекс языка контента: 0 = RU, 1 = EN */
+function dcP(){return (typeof currentLang!=='undefined'&&currentLang==='ru')?DC_P.ru:DC_P.en;}
+function dcLoadOf(i){return DC_LOAD[i-70];}
+function dcHl(s,q){if(!q)return s;var re=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig');return s.replace(/(<[^>]+>)|([^<]+)/g,function(m,tag,txt){return tag?tag:txt.replace(re,'<mark>$1</mark>');});}
+function dcEsc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+function dcTables(u){
+  var ru=dcC()===0,loads=[75,80,85,88,90,91,94,95,99,100,103,105,110].map(function(i){return '<div><b>'+i+'</b><span>'+dcLoadOf(i)+' '+u.kg+'</span></div>';}).join('');
+  var sp=Object.keys(DC_SPEED).map(function(k){var v=DC_SPEED[k];return '<div><b>'+k+'</b><span>'+v+' '+u.kmh+(ru?'':' / '+Math.round(v*0.621)+' mph')+'</span></div>';}).join('');
+  return '<div class="h3 sm">'+u.loadT+'</div><div class="tbl s4">'+loads+'</div><div class="h3 sm">'+u.speedT+'</div><div class="tbl s4">'+sp+'</div>';
+}
+
+function dcRender(){
+  var u=dcUI(),c=dcC();
+  dcId('dc-filters').innerHTML=[['all',u.all]].concat(DC_CATS.map(function(x){return [x.id,x.t[c]];})).map(function(a){return '<button class="f" data-f="'+a[0]+'" aria-pressed="'+(dcState.f===a[0])+'">'+a[1]+'</button>';}).join('');
+  var q=dcState.q.trim().toLowerCase(),out='';
+  DC_CATS.forEach(function(cat){
+    if(dcState.f!=='all'&&dcState.f!==cat.id)return;
+    var items=cat.items.filter(function(it){var t=(it[1]&&c===1)?it[1]:it[0];return !q||(t+' '+it[2+c]).toLowerCase().indexOf(q)>-1;});
+    if(!items.length)return;
+    var open=(q||dcState.f===cat.id||dcState.open===cat.id)?' open':'';
+    out+='<div class="cat'+open+'" id="dc-cat-'+cat.id+'"><button aria-expanded="'+(!!open)+'"><span class="num">'+cat.n+'</span><span><b>'+cat.t[c]+'</b><small>'+cat.d[c]+'</small></span><span class="chev">›</span></button><div class="cbody">'+
+      items.map(function(it){var t=(it[1]&&c===1)?it[1]:it[0];return '<div class="item"><div class="term">'+dcHl(dcEsc(t),q)+'</div><p>'+dcHl(it[2+c],q)+'</p></div>';}).join('')+
+      ((cat.tables&&!q)?dcTables(u):'')+'</div></div>';
+  });
+  dcId('dc-cats').innerHTML=out||'<div class="empty">'+u.empty+'</div>';
+}
+
+function dcParse(raw){
+  var s=raw.trim().replace(/\s+/g,' ').toUpperCase();
+  var m=s.match(/^(HL\s)?(P|LT|ST|T)?\s?(\d{3})\s?\/\s?(\d{2,3})\s?(ZR|R|D|B|-)?\s?(\d{2})\s?(C)?(?:\s?(\d{2,3})(?:\s?\/\s?(\d{2,3}))?\s?\(?([A-Z])\)?)?(?:\s?(XL|RF|REINFORCED|EXTRA LOAD))?\s*$/);
+  if(!m)return null;
+  var P=dcP(),hlp=m[1],pre=m[2],w=+m[3],ar=+m[4],con=m[5],rim=+m[6],cc=m[7],li=m[8],li2=m[9],sp=m[10],xl=m[11],T=[];
+  if(hlp)T.push(['HL',P.hl[0],P.hl[1],'#a56bff']);
+  if(pre)T.push([pre,P.type,P.pn[pre],'#4aa3ff']);
+  T.push([String(w),P.width[0],P.width[1](w),'#f5c518']);
+  T.push([String(ar),P.prof[0],P.prof[1](ar,Math.round(w*ar/100)),'#39d353']);
+  if(con)T.push([con==='-'?'–':con,P.cons,P.cn[con],'#ff9a3c']);
+  T.push([String(rim),P.rim[0],P.rim[1](rim),'#e8321a']);
+  if(cc)T.push(['C',P.com[0],P.com[1],'#4aa3ff']);
+  if(li){var a=dcLoadOf(+li),b=li2?dcLoadOf(+li2):null;T.push([li+(li2?'/'+li2:''),P.load,a?((li2&&b)?P.loadDual(a,b):P.loadOk(a)):P.loadBad,'#b07cff']);}
+  if(sp){var v=DC_SPEED[sp];T.push([sp,P.speed,v?P.speedOk(v):P.speedBad,'#00d1c1']);}
+  if(xl)T.push([xl==='EXTRA LOAD'?'XL':xl,P.xl[0],P.xl[1],'#ff6fa8']);
+  return {T:T,D:2*w*ar/100+rim*25.4,H:w*ar/100};
+}
+function dcShow(){
+  var u=dcUI(),r=dcParse(dcId('dc-inp').value);
+  if(!r){dcId('dc-res').innerHTML='<div class="err">'+u.err+'</div>';return;}
+  var mm=(dcC()===0)?'мм':'mm';
+  dcId('dc-res').innerHTML='<div class="chips">'+r.T.map(function(t){return '<span class="tok" style="--c:'+t[3]+'">'+t[0]+'</span>';}).join('')+'</div>'+
+   '<div class="rows">'+r.T.map(function(t){return '<div class="row" style="--c:'+t[3]+'"><i></i><div><b>'+t[1]+'</b><p>'+t[2]+'</p></div></div>';}).join('')+'</div>'+
+   '<div class="calc"><div><small>'+u.dia+'</small><strong>'+Math.round(r.D)+' '+mm+'</strong></div><div><small>'+u.sw+'</small><strong>'+Math.round(r.H)+' '+mm+'</strong></div></div>';
+}
+
+function dcApplyLang(){
+  var u=dcUI(),set=function(id,t){var e=dcId(id);if(e)e.textContent=t;};
+  set('dc-entry-badge',u.badge);set('dc-entry-title',u.entryT);set('dc-entry-sub',u.entryS);set('dc-entry-label',u.section);
+  set('dc-title',u.title);set('dc-sub',u.sub);set('dc-back',u.back);set('dc-go',u.go);set('dc-ex-label',u.ex);
+  set('dc-map-t',u.mapT);set('dc-map-s',u.mapS);set('dc-foot',u.foot);
+  var q=dcId('dc-q');if(q)q.placeholder=u.searchPh;
+  var inp=dcId('dc-inp');if(inp)inp.setAttribute('aria-label',u.aria);
+  var lg=dcId('dc-legend');if(lg)lg.innerHTML=u.legend.map(function(t,i){return '<span><b>'+(i+1)+'</b>'+t+'</span>';}).join('');
+  dcRender();dcShow();
+}
+function dcOpen(){
+  var o=dcId('dc');o.style.display='block';o.scrollTop=0;
+  try{document.body.style.overflow='hidden';}catch(e){}
+  dcApplyLang();
+}
+function dcClose(){
+  dcId('dc').style.display='none';
+  try{document.body.style.overflow='';}catch(e){}
+}
+function dcInit(){
+  dcId('dc-go').addEventListener('click',dcShow);
+  dcId('dc-inp').addEventListener('keydown',function(e){if(e.key==='Enter'){dcShow();e.target.blur();}});
+  dcId('dc-q').addEventListener('input',function(e){dcState.q=e.target.value;dcRender();});
+  dcId('dc-back').addEventListener('click',dcClose);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dcId('dc').style.display==='block')dcClose();});
+  dcId('dc-filters').addEventListener('click',function(e){var b=e.target.closest('.f');if(!b)return;dcState.f=b.getAttribute('data-f');dcState.open=null;dcRender();});
+  dcId('dc-cats').addEventListener('click',function(e){var h=e.target.closest('.cat>button');if(!h)return;var cat=h.parentElement;cat.classList.toggle('open');h.setAttribute('aria-expanded',cat.classList.contains('open'));});
+  var pins=document.querySelectorAll('#dc .pin');
+  for(var i=0;i<pins.length;i++)pins[i].addEventListener('click',function(){var id=this.getAttribute('data-go');dcState.f='all';dcState.q='';dcId('dc-q').value='';dcState.open=id;dcRender();var el=dcId('dc-cat-'+id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});
+  var ex=document.querySelectorAll('#dc .ex');
+  for(var j=0;j<ex.length;j++)ex[j].addEventListener('click',function(){dcId('dc-inp').value=this.textContent;dcShow();});
+}
+
 var currentLang = 'ru';
 
 function setLanguage(lang) {
@@ -842,6 +1176,7 @@ function setLanguage(lang) {
   if (mkPh) mkPh.textContent = t.carPickMakePh;
   var mdPh = document.getElementById('carModelPh');
   if (mdPh) mdPh.textContent = t.carPickModelPh;
+  if (typeof dcApplyLang === 'function') dcApplyLang();
   // re-render dynamic parts if results are already shown
   if (document.getElementById('results').classList.contains('show')) {
     calculate();
@@ -1160,6 +1495,7 @@ function statCard(label, val, unit, cls, accent) {
 populateCarMakes();
 var savedLang = 'ru';
 try { savedLang = localStorage.getItem('tirecalc_lang') || 'ru'; } catch (e) {}
+dcInit();
 setLanguage(savedLang);
 update();
 </script>
